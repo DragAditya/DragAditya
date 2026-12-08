@@ -1,5 +1,8 @@
+<p align="center">
+  <img src="assets/showreel.svg" alt="Aditya Wagh — selected work showreel: Notchly, Flint, FitOS, Peerlock, DragX CLI" width="100%" />
+</p>
 
-
+<!-- 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DragAditya/DragAditya/main/assets/hero-dark.svg" />
@@ -7,6 +10,7 @@
     <img src="assets/hero-dark.svg" alt="DragAditya — Aditya Wagh, AI engineer and full-stack builder from Maharashtra, India" width="100%" />
   </picture>
 </p>
+-->
 
 <p align="center">
   <a href="https://dragadi.art"><img src="https://img.shields.io/badge/PORTFOLIO-dragadi.art-7C3AED?style=flat-square&amp;labelColor=0B0B10&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" height="28" /></a>&nbsp;
