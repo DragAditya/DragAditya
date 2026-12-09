@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/showreel.svg" alt="Aditya Wagh — selected work showreel: Notchly, Flint, FitOS, Peerlock, DragX CLI" width="100%" />
+  <img src="assets/showreel-fast.svg" alt="Aditya Wagh — selected work showreel: Notchly, Flint, FitOS, Peerlock, DragX CLI" width="100%" />
 </p>
 
 <!-- 
